@@ -28,3 +28,12 @@ Something like the following will appear:
 ![image](https://user-images.githubusercontent.com/49212229/116186590-960da700-a6e9-11eb-90f2-c2d032f0099c.png)
 
 Just click on the start button.
+
+
+### To enter the console
+Open the browser in the IP where the installation is located. If it is your laptop it may be: http://127.0.0.1:8080/login
+
+The default login is: demo/demo 
+
+more info on authentication:
+https://stage.docs.zeebe.io/operate-deployment-guide/authentication.html
