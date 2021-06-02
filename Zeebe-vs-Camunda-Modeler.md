@@ -22,3 +22,6 @@ The easiest way to do this is for all platforms is:
 2. Extract and execute the Zeebe Modeler application.
 
 We can see other ways to download Zeebe Modeler for macOS and Windows [here](https://github.com/zeebe-io/zeebe-modeler).
+
+update: zeebe-modeler is no longer updated, look for:
+https://camunda.com/download/modeler/
